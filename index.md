@@ -4,7 +4,7 @@ layout: home
 nav_order: 1
 ---
 
-Første ændring i index.md filen. 
+Siden er under opbygning.  
 
 Udkommentering af standardteksten. 
 Udkommentering sker med <!-- teksten der skal udkommenteres -->
