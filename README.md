@@ -1,3 +1,7 @@
+# OS2ai-håndbogen
+Dette repository indeholder kildefilerne til [OS2-håndbogen](https://os2ai.github.io/haandbook/).
+
+
 > [!IMPORTANT] 
 > *Remove this section from your README.md after completing all setup tasks!*
 > - [ ] Click the green "Use this template" button above.
